@@ -95,12 +95,12 @@ An enterprise-grade, virtualized Security Operations Center (SOC) architecture i
 
 *March 2025 – August 2026*
 
-- Monitored and triaged 50+ daily security alerts using Splunk and Microsoft Sentinel in a 24×7 Security Operations Centre.
-- Analysed logs from firewalls, endpoints, cloud services, and IDS/IPS systems to identify suspicious activity.
-- Investigated phishing, malware, ransomware, and brute-force attacks using email header analysis, URL inspection, and IOC validation.
-- Performed initial incident triage, collected evidence, and escalated confirmed incidents to Level 2 analysts.
-- Assisted in developing and tuning Microsoft Sentinel analytics rules using Kusto Query Language (KQL).
-- Mapped attacker behaviour to the MITRE ATT&CK framework and prepared incident investigation reports.
+• Monitored and triaged 50+ daily security alerts (∼1,200+/month) in a 24×7 SOC using Splunk (SPL) and
+Microsoft Sentinel (KQL), cutting false positives through standardized playbook triage.
+• Correlated logs across firewalls, cloud services, endpoints, and IDS/IPS; investigated phishing, malware, ransomware, and
+brute-force attacks via email header, URL, and IOC analysis.
+• Authored and tuned Microsoft Sentinel KQL analytics rules for anomalous authentication detection and mapped
+adversary TTPs to MITRE ATT&CK in L2 escalation reports
 
 ### Test Engineer — Security & Compliance
 
@@ -108,11 +108,10 @@ An enterprise-grade, virtualized Security Operations Center (SOC) architecture i
 
 *August 2022 – August 2023*
 
-- Conducted security and compliance testing for more than 50 game applications and internal tools.
-- Executed over 100 test cases per week to identify anomalies and validate application controls.
-- Reported 20–30 defects monthly using Jira.
-- Identified potential security gaps and recommended improvements to application security controls.
-- Supported internal audits, risk mitigation, and compliance.
+• Executed 100+ weekly security and compliance test cases across 50+ gaming applications, assessing data privacy
+practices, age-rating enforcement, advertising standards, in-app purchase controls and platform policy adherence.
+• Investigated compliance deviations, documented 20–30 issues monthly in Jira, and collaborated with engineering teams
+to drive corrective actions, validate fixes and maintain compliance with defined security and regulatory requirements.
 
 ### Junior Engineer — Technical Support & Monitoring
 
@@ -120,11 +119,10 @@ An enterprise-grade, virtualized Security Operations Center (SOC) architecture i
 
 *October 2019 – December 2020*
 
-- Monitored industrial refrigeration and HVAC systems to maintain operational performance and availability.
-- Analysed system logs to identify anomalies and operational risks.
-- Collaborated with field and engineering teams to troubleshoot and resolve technical incidents.
-- Contributed to a 15% reduction in system downtime through monitoring and troubleshooting activities.
-- Documented incidents and resolutions to support audits and continuous improvement.
+• Provided technical support for industrial HVAC systems, compressors and building automation equipment, gaining
+hands-on exposure to PLC-based control systems and SCADA/HMI environments.
+• Assisted in troubleshooting equipment and control-system issues, coordinating with field engineering teams and supporting
+reliable operation of industrial systems.
 
 ---
 
