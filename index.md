@@ -213,7 +213,7 @@ I'm also happy to connect with engineers and professionals working on cloud plat
 
 - **GitHub:** [github.com/yash-jawoor1](https://github.com/yash-jawoor1)
 - **Email:** [yash.jawoor@gmail.com](mailto:yash.jawoor@gmail.com)
-- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/yashrajsingh-j-aa204742a/)
+- **LinkedIn:** [Connect with me on LinkedIn](www.linkedin.com/in/yashrajsingh-j-02795b453)
 
 ---
 
